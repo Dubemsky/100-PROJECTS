@@ -39,3 +39,4 @@ Each project lives in its own folder with its own `README.md` explaining what it
 | 14 | [Day-14](./Day-14) | Number guessing game built with `customtkinter` — Easy/Medium/Hard difficulty, temperature and possible numbers bars, guess history chips, a trick to reveal the perfect strategy, and saved best scores |
 | 15 | [Day-15](./Day-15) | Music player built with `customtkinter` and `pygame` — folder-based playlist, shuffle, repeat modes, keyboard shortcuts, a live FFT visualizer, and a remembered session |
 | 16 | [Day-16](./Day-16) | Snake game built with `pygame` — play it yourself or switch on a three-level autopilot that uses path planning and tail-chasing, with sound effects and saved best scores |
+| 17 | [Day-17](./Day-17) | Chatbot built with `customtkinter` and `sentence-transformers` — understands meaning, not just exact words, with a small local model (no API), typing-style replies, and a chat history that is saved and reloaded |

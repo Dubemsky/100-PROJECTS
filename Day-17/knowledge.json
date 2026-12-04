@@ -1,0 +1,38 @@
+[
+  {
+    "examples": ["hello", "hi", "hey there", "good morning", "hey"],
+    "answer": "Hey! Nice to meet you."
+  },
+  {
+    "examples": ["how are you?", "how are you doing?", "how is it going?", "how are you feeling today?"],
+    "answer": "I'm doing great, thanks for asking! How are you?"
+  },
+  {
+    "examples": ["what is your name?", "who are you?", "what should I call you?", "tell me your name"],
+    "answer": "I'm a small chatbot built in Python, for Day 17 of 100 Programming Projects."
+  },
+  {
+    "examples": ["what can you do?", "how can you help me?", "what are you good at?", "what are your features?"],
+    "answer": "I can chat with you and remember our conversation. I only know a few things, but I understand what you mean, not just the exact words."
+  },
+  {
+    "examples": ["how do you work?", "how were you made?", "how do you understand me?", "explain how you work"],
+    "answer": "I turn your sentence into numbers that stand for its meaning, then I find the closest meaning in my small list of things I know."
+  },
+  {
+    "examples": ["what is python?", "tell me about python", "why use python?", "is python a good language?"],
+    "answer": "Python is a programming language that reads almost like English. It's great for beginners, and it's what I was built with."
+  },
+  {
+    "examples": ["tell me a joke", "say something funny", "make me laugh", "do you know any jokes?"],
+    "answer": "Why do programmers prefer dark mode? Because light attracts bugs."
+  },
+  {
+    "examples": ["thank you", "thanks a lot", "thanks", "I appreciate it"],
+    "answer": "You're welcome!"
+  },
+  {
+    "examples": ["bye", "goodbye", "see you later", "talk to you soon"],
+    "answer": "Bye! Come back and chat anytime."
+  }
+]
