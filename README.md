@@ -40,3 +40,4 @@ Each project lives in its own folder with its own `README.md` explaining what it
 | 15 | [Day-15](./Day-15) | Music player built with `customtkinter` and `pygame` — folder-based playlist, shuffle, repeat modes, keyboard shortcuts, a live FFT visualizer, and a remembered session |
 | 16 | [Day-16](./Day-16) | Snake game built with `pygame` — play it yourself or switch on a three-level autopilot that uses path planning and tail-chasing, with sound effects and saved best scores |
 | 17 | [Day-17](./Day-17) | Chatbot built with `customtkinter` and `sentence-transformers` — understands meaning, not just exact words, with a small local model (no API), typing-style replies, and a chat history that is saved and reloaded |
+| 18 | [Day-18](./Day-18) | Flappy Bird built with `pygame` and `sounddevice` — clap into your microphone (or press Space) to flap, with a live loudness meter, scrolling pipes, and a score |
