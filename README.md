@@ -41,3 +41,4 @@ Each project lives in its own folder with its own `README.md` explaining what it
 | 16 | [Day-16](./Day-16) | Snake game built with `pygame` — play it yourself or switch on a three-level autopilot that uses path planning and tail-chasing, with sound effects and saved best scores |
 | 17 | [Day-17](./Day-17) | Chatbot built with `customtkinter` and `sentence-transformers` — understands meaning, not just exact words, with a small local model (no API), typing-style replies, and a chat history that is saved and reloaded |
 | 18 | [Day-18](./Day-18) | Flappy Bird built with `pygame` and `sounddevice` — clap into your microphone (or press Space) to flap, with a live loudness meter, scrolling pipes, and a score |
+| 19 | [Day-19](./Day-19) | CV tailor built with `Flask` and the Gemini API — rewrites your CV and writes a cover letter for a job ad, flags any line that isn't backed by your real CV, and tracks your applications |
